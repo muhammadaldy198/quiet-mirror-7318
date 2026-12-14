@@ -2,7 +2,7 @@
 import os
 from pathlib import Path
 
-LINE = "Dad, I made your lunch. It's 2 bananas and a drawing of a sandwich. The sandwich is ham, your favourite. Love Mia x"
+LINE = "Your ring made another break for the drain. Rescued it off the sink edge and re-proposed. It said yes, obviously. Stuck with me x"
 
 
 def main() -> None:

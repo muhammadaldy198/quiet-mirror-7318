@@ -9,6 +9,8 @@ import main
 
 HERE = Path(__file__).resolve().parent
 
+EXPECTED_LINE = "Your ring made another break for the drain. Rescued it off the sink edge and re-proposed. It said yes, obviously. Stuck with me x"
+
 
 def run_main(path: Path) -> bytes:
     env = dict(os.environ, ENTRY_OUTPUT=str(path))
@@ -25,6 +27,7 @@ class EntryTest(unittest.TestCase):
         self.assertEqual(first, second)
         text = first.decode("utf-8")
         self.assertEqual(text, main.LINE + "\n")
+        self.assertEqual(main.LINE, EXPECTED_LINE)
         line = text[:-1]
         self.assertNotIn("\n", line)
         self.assertNotIn("\r", line)
